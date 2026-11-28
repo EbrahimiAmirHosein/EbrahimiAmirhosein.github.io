@@ -51,6 +51,11 @@ author_profile: true
     transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
+  /* Square logos: show the whole image instead of cropping to the card */
+  .project-image--logo {
+    object-fit: contain;
+    padding: 1rem;
+  }
   .project-card:hover .project-image {
     transform: scale(1.04);
   }
@@ -104,6 +109,22 @@ author_profile: true
 <div class="projects-container" id="projectsContainer">
 
 <!-- ================= NEW PROJECTS (TOP) ================= -->
+<div class="project-card">
+  <img src="/images/Annotra.png" alt="Annotra" class="project-image project-image--logo">
+  <div class="project-content">
+    <div class="project-title">Annotra</div>
+    <div class="project-description">Free, serverless image annotation on your own Google Drive. Create bounding-box and polygon labels for computer vision datasets, with custom labels, shared-folder collaboration, and one consistent JSON file per image.</div>
+    <a href="https://github.com/EbrahimiAmirHosein/Annotra" class="project-link"> View Project</a>
+  </div>
+</div>
+<div class="project-card">
+  <img src="/images/scholar-agent.png" alt="Scholar-Agent" class="project-image project-image--logo">
+  <div class="project-content">
+    <div class="project-title">Scholar-Agent</div>
+    <div class="project-description">Finds real references and verifies existing ones against open scholarly databases. Searches and follows the citation graph to discover papers with official BibTeX, and checks .bib files for wrong fields, mismatched DOIs, and retracted work.</div>
+    <a href="https://github.com/EbrahimiAmirHosein/Scholar-Agent" class="project-link"> View Project</a>
+  </div>
+</div>
 
 <div class="project-card">
   <img src="/images/TCGA-HUB.png" alt="TCGA Histology Hub" class="project-image">
