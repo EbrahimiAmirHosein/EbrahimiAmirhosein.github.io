@@ -38,7 +38,7 @@ ul.twocol li {
 
 
 <p class="intro">
-Hi, I'm <span class="highlight">Amirhossein Ebrahimi</span>, an AI/ML researcher with 5 years of experience developing machine learning solutions across computer vision, generative modeling, time-series analysis, and large-scale data processing. I completed my <a href="https://learner.mycreds.ca/sharelink/76d7f877-99ad-4202-833d-57c6fc50edc3/79f3ebfe-4a77-4785-a3b3-8c3750e2d32c", target=" blank" rel="noopener"> Master of Applied Science in Biomedical Engineering</a> with a specialization in Artificial Intelligence at the University of Ottawa. 
+Hi, I'm <span class="highlight">Amirhossein Ebrahimi</span>, an AI/ML researcher with 5 years of experience developing machine learning solutions across computer vision, generative modeling, time-series analysis, and large-scale data processing. I completed my <a href="https://learner.mycreds.ca/sharelink/76d7f877-99ad-4202-833d-57c6fc50edc3/79f3ebfe-4a77-4785-a3b3-8c3750e2d32c", target="_blank" rel="noopener">Master of Applied Science in Biomedical Engineering</a> with a specialization in Artificial Intelligence at the University of Ottawa. 
 </p>
 
 My work spans multiple domains, with a particular focus on **healthcare AI**, **biomedical imaging**, and **computational pathology**. I have experience tackling complex problems involving **gigapixel images**, **high-dimensional biological data**, and **large-scale datasets**, from data preprocessing and model development to optimization, validation, and deployment.
