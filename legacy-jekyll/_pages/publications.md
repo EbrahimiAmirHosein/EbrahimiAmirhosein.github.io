@@ -164,8 +164,14 @@ author_profile: true
         <b>A.H. Ebrahimi</b>, H. Vafaei, M. Asghari, A. Sadr, D. Rahmati
       </div>
       <div class="pub-source">
-        ACM Transactions on Reconfigurable Technology and Systems (TRETS), 2026 (in press)
+        ACM Transactions on Reconfigurable Technology and Systems (TRETS), December 2026
       </div>
+      <a
+        class="pub-link"
+        href="https://doi.org/10.1145/3871845"
+      >
+        DOI
+      </a>
     </li>
 
     <li class="pub-item">
@@ -302,6 +308,22 @@ author_profile: true
       >
         DOI
       </a>
+    </li>
+  </ul>
+
+  <!-- UNDER REVIEW -->
+  <h2 class="pub-section-title">Under Review</h2>
+  <ul class="pub-list">
+    <li class="pub-item preprint">
+      <div class="pub-title">
+        Not All Tiles Are Created Equal: Self-Supervised, Task-Agnostic Tile Selection with MITRA
+      </div>
+      <div class="pub-authors">
+        <b>A.H. Ebrahimi</b>, M. Komeili, A. Mer
+      </div>
+      <div class="pub-source">
+        Submitted to IEEE Transactions on Medical Imaging
+      </div>
     </li>
   </ul>
 
