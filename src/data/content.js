@@ -2,7 +2,7 @@ export const profile = {
   name: "Amirhosein Ebrahimi",
   role: "M.A.Sc. in Biomedical Engineering with a Specialization in Bioinformatics",
   location: "Ottawa / Canada",
-  email: "amirh.ebrahimi1377@gmail.com",
+  email: "amir.erhm@gmail.com",
   avatar: "/images/ProfileP.png",
   cv: "/CV___AHE.pdf",
   links: {
