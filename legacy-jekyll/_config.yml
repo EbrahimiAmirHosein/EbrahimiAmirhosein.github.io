@@ -150,6 +150,29 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # Unused template pages, sample content and tooling: kept in the repo, not published
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html # sample list; the real page is _pages/teaching.md
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - _portfolio
+  - _posts
+  - _publications
+  - _talks
+  - _teaching
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
 keep_files:
   - .git
   - .svn
