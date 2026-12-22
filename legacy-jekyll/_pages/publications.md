@@ -161,7 +161,7 @@ author_profile: true
         High-Performance and Configurable SW/HW Co-Design of Biologically Plausible Neural Networks
       </div>
       <div class="pub-authors">
-        <b>A.H. Ebrahimi</b>, H. Vafaei, M. Asghari, A. Sadr, D. Rahmati
+        <b>A.H. Ebrahimi</b>, H. Vafaei, A. Sadr, M. Asghari, D. Rahmati
       </div>
       <div class="pub-source">
         ACM Transactions on Reconfigurable Technology and Systems (TRETS), December 2026
